@@ -1,8 +1,7 @@
  
  ##  👋Olá, me chamo Matheus Gabriel!
-- 🌱 PUC/A.D.S.
 - 🔳 Js,Python,HTML,SQL/SSMS,CSS...
-- 💬 telefone: (11)91550-1060
+- 💬 telefone: (11)98464-0843
 - 📫 e-mail: matheusgabrid@gmail.com
 
 ##
