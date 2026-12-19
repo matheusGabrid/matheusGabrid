@@ -2,16 +2,16 @@
 
 <br>
 
-<sub>São Paulo • Brasil</sub>
+<sub>─&nbsp;&nbsp;São Paulo • Brasil&nbsp;&nbsp;─</sub>
 
-<br>
 
-· ◆ ·
 
-<br>
+<sub>·&nbsp;&nbsp;✦&nbsp;&nbsp;·</sub>
+
+
 
 <p align="center">
-  <img src="https://cdn.simpleicons.org/python/8b949e" width="20" height="20" alt="Python" title="Python" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/html5/8b949e" width="20" height="20" alt="HTML" title="HTML" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/mysql/8b949e" width="20" height="20" alt="MySQL" title="MySQL" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/docker/8b949e" width="20" height="20" alt="Docker" title="Docker" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/css/8b949e" width="20" height="20" alt="CSS" title="CSS" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/javascript/8b949e" width="20" height="20" alt="JavaScript" title="JavaScript" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/django/8b949e" width="20" height="20" alt="Django" title="Django" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/git/8b949e" width="20" height="20" alt="Git" title="Git" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="Python" title="Python" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="HTML" title="HTML" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="30" alt="MySQL" title="MySQL" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="38" alt="Docker" title="Docker" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="CSS" title="CSS" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="JavaScript" title="JavaScript" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" height="30" alt="Django" title="Django" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="Git" title="Git" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="30" alt="PostgreSQL" title="PostgreSQL" />
 </p>
 
 <br>
