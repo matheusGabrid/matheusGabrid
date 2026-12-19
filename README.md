@@ -1,72 +1,31 @@
-<div align="center">
-
 # Matheus Alves
-### Estudante de Análise e Desenvolvimento de Sistemas · Buscando estágio em TI
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/matheus-alves-389801433/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:matheusdev2110@gmail.com)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5511984640843)
+Oi! Eu sou o Matheus, moro em Praia Grande/SP e estudo Análise e Desenvolvimento de Sistemas na UMC (EAD, termino em 2028). Estou procurando minha primeira oportunidade de estágio em TI/desenvolvimento. Pode ser remoto, híbrido ou presencial aqui na Baixada Santista.
 
-📍 Praia Grande/SP · Aberto a estágio remoto, híbrido e presencial na Baixada Santista
+[LinkedIn](https://www.linkedin.com/in/matheus-alves-389801433/) · [matheusdev2110@gmail.com](mailto:matheusdev2110@gmail.com) · [WhatsApp](https://wa.me/5511984640843)
 
-</div>
+## Como cheguei até aqui
 
----
+Antes da faculdade, passei no IFSP para Automação Industrial, ficando no top 5. Foi lá que comecei a mexer mais com informática e percebi que gostava da parte de lógica e de resolver problemas com código. Acabei mudando o rumo para ADS, que é a área em que quero trabalhar.
 
-## 👨‍💻 Sobre mim
+Hoje meu foco de estudo é backend. Estou aprendendo Python, MySQL e Docker, e também uso HTML, CSS, JavaScript e Git/GitHub nos projetos que faço para praticar. Além da faculdade, fiz alguns cursos de IA generativa (Google/Gemini, IBM, Microsoft & Founderz e Santander Open Academy).
 
-Estudante de **Análise e Desenvolvimento de Sistemas** (UMC EAD, conclusão em 2028), em busca da minha primeira oportunidade de **estágio em TI/desenvolvimento**.
+## Um projeto que fiz
 
-Minha trajetória começou com aprovação no **TOP 5 do IFSP em Automação Industrial**, onde tive contato avançado com informática e descobri afinidade com **lógica computacional, algoritmos e resolução de problemas** — o que me levou a buscar formação direcionada em ADS.
+Fiz o site da [DE Assessoria – Crédito Imobiliário](https://matheusgabrid.github.io/de-assessoria-credito-imobiliario/), que está no ar. Ele tem um simulador de financiamento (SAC e Price, mostrando a parcela, os juros e o custo total), seções sobre bancos, serviços, documentos, custos e dúvidas frequentes, e um botão para chamar no WhatsApp já com a mensagem pronta. Fiz com HTML, CSS e JavaScript e publiquei no GitHub Pages.
 
-Hoje estudo **Python, MySQL e Docker**, com foco em backend e fundamentos sólidos de programação, além de cursos de **IA generativa** (Google/Gemini, IBM, Microsoft & Founderz, Santander Open Academy).
+## Formação e cursos
 
----
+- Análise e Desenvolvimento de Sistemas – UMC EAD (em andamento, conclusão em 2028)
+- Automação Industrial – IFSP (top 5 no ingresso)
+- Domine IA com Gemini – Google
+- Fundamentos de IA: Comece com IA Generativa – IBM
+- Especialista em Inteligência Artificial – Microsoft & Founderz
+- IA Generativa para Desenvolvedores – Santander Open Academy
+- Gestão de Tempo – Harvard Business School
+- Inglês básico – Kultivi
 
-## 🛠️ Stack e ferramentas
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-</div>
-
----
-
-## 🚀 Projeto em destaque
-
-### [DE Assessoria — Crédito Imobiliário](https://matheusgabrid.github.io/de-assessoria-credito-imobiliario/)
-Site completo e publicado para uma assessoria de crédito imobiliário:
-- Layout premium preto e dourado, responsivo
-- **Simulador de financiamento** (SAC e Price) com parcela, juros totais, custo total e renda sugerida
-- Seções de bancos, serviços, documentos, custos e dúvidas frequentes
-- Contato direto por WhatsApp com mensagem pronta
-
-**Tecnologias:** HTML · CSS · JavaScript · GitHub Pages
-
----
-
-## 🎓 Formação e cursos
-
-- 🎓 **Análise e Desenvolvimento de Sistemas** — UMC EAD (em andamento, conclusão em 2028)
-- 🏆 **TOP 5 no IFSP** — Automação Industrial
-- 🤖 Domine IA com Gemini — Google
-- 🤖 Fundamentos de IA: Comece com IA Generativa — IBM
-- 🤖 Especialista em Inteligência Artificial — Microsoft & Founderz
-- 🤖 IA Generativa para Desenvolvedores — Santander Open Academy
-- ⏱️ Gestão de Tempo — Harvard Business School
-- 🇬🇧 Inglês Básico — Kultivi
-
----
-
-## 📊 Estatísticas do GitHub
+## Estatísticas do GitHub
 
 <div align="center">
 
@@ -85,8 +44,4 @@ Site completo e publicado para uma assessoria de crédito imobiliário:
 
 ---
 
-<div align="center">
-
-💬 Aberto a oportunidades de estágio em desenvolvimento e TI — me chama no [LinkedIn](https://www.linkedin.com/in/matheus-alves-389801433/)!
-
-</div>
+Se quiser falar comigo sobre uma vaga de estágio ou algum projeto, me chama no [LinkedIn](https://www.linkedin.com/in/matheus-alves-389801433/) ou no [WhatsApp](https://wa.me/5511984640843).
