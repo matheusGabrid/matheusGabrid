@@ -2,7 +2,7 @@
 
 <br>
 
-<sub>23y • SP</sub>
+<sub>São Paulo • Brasil</sub>
 
 <br>
 
