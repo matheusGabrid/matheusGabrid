@@ -4,7 +4,7 @@
 
 # Matheus Alves
 
-<sub>DESENVOLVIMENTO DE SOFTWARE &nbsp;·&nbsp; PRAIA GRANDE — SP</sub>
+<sub>PRAIA GRANDE — SP</sub>
 
 <br>
 
@@ -24,16 +24,11 @@ Crio sites e sistemas claros, úteis e bem construídos.
 
 <sub>PROJETO EM DESTAQUE</sub>
 
-### [DE Assessoria — Crédito Imobiliário](https://matheusgabrid.github.io/de-assessoria-credito-imobiliario/)
-
-Site institucional com simulador de financiamento.  
-O visitante simula em poucos passos, sem fricção.
-
-<sub>HTML &nbsp;·&nbsp; CSS &nbsp;·&nbsp; JAVASCRIPT</sub>
+**[DE Assessoria — Crédito Imobiliário](https://matheusgabrid.github.io/de-assessoria-credito-imobiliario/)** — uma experiência pensada para decidir com clareza.
 
 <br>
 
-<sub>PYTHON</sub>
+<sub>OUTROS PROJETOS</sub>
 
 **[Simulador de Financiamento](https://github.com/matheusGabrid/simulador-financiamento-python)** — compara parcelas nos sistemas SAC e Price.  
 **[Controle de Estoque](https://github.com/matheusGabrid/controle-estoque-python)** — organiza produtos e movimentações com SQLite.
@@ -51,17 +46,13 @@ Em busca de estágio em desenvolvimento.
 
 <br>
 
-<sub>PYTHON &nbsp;·&nbsp; MYSQL &nbsp;·&nbsp; DOCKER</sub>
-
-<br>
-
 ---
 
 <br>
 
 <div align="center">
 
-[LinkedIn](https://www.linkedin.com/in/matheus-alves-389801433/) &nbsp;·&nbsp; [matheusdev2110@gmail.com](mailto:matheusdev2110@gmail.com) &nbsp;·&nbsp; [WhatsApp](https://wa.me/5511984640843)
+[LinkedIn](https://www.linkedin.com/in/matheus-alves-389801433/)
 
 <br><br>
 
