@@ -10,9 +10,9 @@
 
 <br>
 
-Crio sites e sistemas claros, úteis e bem construídos.
 
-<br>
+
+
 
 </div>
 
