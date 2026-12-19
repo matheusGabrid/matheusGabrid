@@ -75,6 +75,14 @@ Site completo e publicado para uma assessoria de crédito imobiliário:
 
 </div>
 
+## 🐍 Contribuições
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/matheusGabrid/matheusGabrid/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/matheusGabrid/matheusGabrid/output/github-contribution-grid-snake.svg" />
+  <img alt="Animação da cobrinha das contribuições" src="https://raw.githubusercontent.com/matheusGabrid/matheusGabrid/output/github-contribution-grid-snake.svg" />
+</picture>
+
 ---
 
 <div align="center">
