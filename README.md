@@ -2,8 +2,6 @@
 
 <br>
 
-# Matheus Alves
-
 <sub>PRAIA GRANDE — SP</sub>
 
 <br>
