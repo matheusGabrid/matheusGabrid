@@ -56,10 +56,6 @@ Em busca de estágio em desenvolvimento.
 
 <br><br>
 
-<sub>🐍 &nbsp;CONTRIBUIÇÕES</sub>
-
-<br><br>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/matheusGabrid/matheusGabrid/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/matheusGabrid/matheusGabrid/output/github-contribution-grid-snake.svg" />
